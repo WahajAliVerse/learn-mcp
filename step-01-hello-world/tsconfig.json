@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    // Wrangler bundles the Worker with esbuild; tsc only type-checks.
+    "noEmit": true,
+    "target": "es2024",
+    "module": "es2022",
+    "lib": ["es2024"],
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    // Env and the Workers runtime APIs come from `wrangler types`.
+    "types": ["./worker-configuration.d.ts", "node"]
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts", "vitest.config.ts", "worker-configuration.d.ts"]
+}
